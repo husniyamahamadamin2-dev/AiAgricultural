@@ -1,0 +1,1 @@
+"""AI Agriculture backend package."""

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account · AI Agriculture</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="register">
+  <main class="card auth-card">
+    <a class="brand" href="/">AI Agriculture</a>
+    <h1>Create your account</h1>
+    <p>Save your crop health checks in one place.</p>
+    <form id="register-form">
+      <label>Name<input name="name" autocomplete="name" maxlength="120" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+      <button class="button" type="submit">Create account</button>
+    </form>
+    <p id="form-message" class="message" role="status"></p>
+    <p>Already registered? <a href="/login.html">Log in</a></p>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>

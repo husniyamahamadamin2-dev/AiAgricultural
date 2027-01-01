@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · AI Agriculture</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="dashboard">
+  <header class="topbar">
+    <a class="brand" href="/">AI Agriculture</a>
+    <nav><a href="/dashboard.html">Dashboard</a><a href="/prediction.html">New check</a><a href="/history.html">History</a><button id="logout-button" class="link-button">Log out</button></nav>
+  </header>
+  <main class="content">
+    <p class="eyebrow">Farmer dashboard</p>
+    <h1>Hello, <span id="farmer-name">farmer</span></h1>
+    <section class="card">
+      <h2>Your checks</h2>
+      <p class="stat" id="prediction-count">Loading…</p>
+      <a class="button" href="/prediction.html">Analyze a leaf image</a>
+    </section>
+    <section class="card">
+      <h2>Recent predictions</h2>
+      <div id="recent-predictions" class="table-wrap">Loading…</div>
+    </section>
+    <p id="page-message" class="message" role="status"></p>
+  </main>
+  <script src="/js/app.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
